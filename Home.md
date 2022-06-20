@@ -25,4 +25,7 @@ Amp Rack is a Guitar / Voice Audio Effects Processor for Android. Amp Rack is an
 * Completely Open Source App: Download the code from https://acoustixaudio.org
 
 ### Screenshots
-![Screenshot_2022-04-03-12-20-01-195_com shajikhan ladspa amprack](https://user-images.githubusercontent.com/17184025/174635116-2f118157-6bed-4a5e-8b7c-39abf3d9c764.jpg)
+<img src="https://user-images.githubusercontent.com/17184025/174635116-2f118157-6bed-4a5e-8b7c-39abf3d9c764.jpg" width=200/>
+<img src="https://user-images.githubusercontent.com/17184025/174636481-ffd4c51a-5f88-4d69-9078-1510dafb976c.jpg" width=200/>
+<img src="https://user-images.githubusercontent.com/17184025/174636495-7928ed76-4d53-4ef1-b1c2-5aa99c93c21c.jpg" width=200/>
+<img src="https://user-images.githubusercontent.com/17184025/174636503-c3b2cf00-66e2-42c0-9bb5-7e4eb2a2049b.jpg" width=200/>
