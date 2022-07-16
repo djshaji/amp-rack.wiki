@@ -22,3 +22,5 @@ Click the + Effect button to add an effect to the effect chain
 
 By default the list shows all available effects. You can add some plugins to your favorites, and toggle the show favourites button to show only _liked_ effects
 
+![show favs](https://user-images.githubusercontent.com/17184025/179359861-73bf2d04-c8d2-44eb-b673-a64b9b3d4ba1.jpg)
+
