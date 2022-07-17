@@ -49,3 +49,37 @@ Click on the record button to enable recording before you turn on the effect eng
 
 ![rec](https://user-images.githubusercontent.com/17184025/179393528-8ca73cf4-a0b5-4218-b312-12f857913e27.jpg)
 
+### What are presets?
+Presets are plugin settings which you can save for use later. When you save a preset, the entire effect engine configuration is saved. 
+
+### How do I use Presets?
+Tap the Preset button on the navigation bar to switch to the Preset Tab.
+
+![preset](https://user-images.githubusercontent.com/17184025/179393883-dbc4cd63-ba72-44e5-a108-8fbb7f1eff55.jpg)
+
+### How do I save a preset?
+Tap the + Preset button to open the Add Preset Dialog
+
+![add_preset](https://user-images.githubusercontent.com/17184025/179394029-db829289-2e2b-4dd0-8e82-2080e7a0c483.jpg)
+
+
+The following is saved with a preset:
+1. Plugin Parameter Configuration
+2. Plugin Sequence
+
+:bulb: You can share a preset publicly by enabling the public option while saving a preset.
+
+### What is the Preset Library?
+The Preset Library contains Presets created by users and the Amp Rack team. You can sort the presets by date or popular rating. Use presets from the library to quickly find great sounds for your guitar.
+
+:bulb: _Like_ your favourite presets to quickly find them later and to increase their rating.
+
+### How do I use the Preset Library?
+On the Presets screen, tap the Library tab header to switch to the Library tab.
+
+![lib](https://user-images.githubusercontent.com/17184025/179394200-33b13fa6-9288-4bfb-bc95-8cd1049d5736.jpg)
+
+### How do I load a preset from my saved presets or the preset library?
+Tap the Big Play Button :play_or_pause_button: to load a preset
+
+![load_p](https://user-images.githubusercontent.com/17184025/179394301-5f6e623b-45d1-434c-9155-afece9c6bc9d.jpg)
