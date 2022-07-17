@@ -83,3 +83,20 @@ On the Presets screen, tap the Library tab header to switch to the Library tab.
 Tap the Big Play Button :play_or_pause_button: to load a preset
 
 ![load_p](https://user-images.githubusercontent.com/17184025/179394301-5f6e623b-45d1-434c-9155-afece9c6bc9d.jpg)
+
+### Where are my recorded tracks?
+Tap the recordings icon on the navigation bar to switch to the recordings tab.
+
+![rec_t](https://user-images.githubusercontent.com/17184025/179394384-b12473ae-9571-4313-9409-6aac82aa4801.jpg)
+
+### How do I play a recorded track?
+Tap a file from the list to play it.
+
+![play](https://user-images.githubusercontent.com/17184025/179394420-d0fb986d-5475-4c8b-bb9b-199b6942c1d4.jpg)
+
+### How do I share a recorded track?
+Long press a file to share it.
+
+### How do I play a file as a backing track?
+Play a recorded file and turn on the loop option.
+
