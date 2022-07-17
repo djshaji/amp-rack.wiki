@@ -32,3 +32,18 @@ Click the + button to add plugin to the effects chain, or ♡ button to add plug
 
 ![add1](https://user-images.githubusercontent.com/17184025/179393269-17666404-b49a-4197-b3f4-fc8fe6a8be1c.jpg)
 
+### How do I change effect parameters?
+Move the sliders to change effect parameters. Labels above parameters indicate name of the parameter.
+
+![params](https://user-images.githubusercontent.com/17184025/179393355-a9be9111-a756-489d-9519-b8ff973e7807.jpg)
+
+### Does changing the sequence of plugins change the sound?
+Absolutely! Putting a compress before and after a distortion effect has completely different connotations. Try for yourself and find out!
+
+### How do I record audio?
+Click on the record button to enable recording before you turn on the effect engine.
+:bulb: You cannot turn recording on or off while the effect engine is running.
+:bulb: You can record a backing track with chords or rhythm which can be played on loop. 
+
+![rec](https://user-images.githubusercontent.com/17184025/179393528-8ca73cf4-a0b5-4218-b312-12f857913e27.jpg)
+
