@@ -112,6 +112,8 @@ As with the recordings tab, click on any drum track to play it, and turn on loop
 ### How do I modify app Settings?
 From the overflow menu, click on Settings.
 
+![settings](https://user-images.githubusercontent.com/17184025/179396279-c639b08d-ad5a-425e-a027-0d09fc4dab61.jpg)
+
 ### How do I change the theme?
 Go to Settings :arrow_right: Theme :arrow_right: Background
 
