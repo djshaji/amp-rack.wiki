@@ -42,7 +42,9 @@ Absolutely! Putting a compress before and after a distortion effect has complete
 
 ### How do I record audio?
 Click on the record button to enable recording before you turn on the effect engine.
+
 :bulb: You cannot turn recording on or off while the effect engine is running.
+
 :bulb: You can record a backing track with chords or rhythm which can be played on loop. 
 
 ![rec](https://user-images.githubusercontent.com/17184025/179393528-8ca73cf4-a0b5-4218-b312-12f857913e27.jpg)
