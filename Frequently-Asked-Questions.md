@@ -49,6 +49,9 @@ Click on the record button to enable recording before you turn on the effect eng
 
 ![rec](https://user-images.githubusercontent.com/17184025/179393528-8ca73cf4-a0b5-4218-b312-12f857913e27.jpg)
 
+### How do I change the audio recording format?
+Go to Settings :left_right_arrow: Export Settings :left_right_arrow: Audio Export Format
+
 ### What are presets?
 Presets are plugin settings which you can save for use later. When you save a preset, the entire effect engine configuration is saved. 
 
