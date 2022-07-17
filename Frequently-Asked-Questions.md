@@ -100,3 +100,29 @@ Long press a file to share it.
 ### How do I play a file as a backing track?
 Play a recorded file and turn on the loop option.
 
+![loop](https://user-images.githubusercontent.com/17184025/179395833-85421b37-02ca-408f-9abc-cfabbcca794d.jpg)
+
+### How do I use the Drum Machine?
+Tap the Drum Machine icon on the navigation bar to switch to the drum machine tab.
+
+![drums](https://user-images.githubusercontent.com/17184025/179395899-48b8185e-4c43-40a3-a7da-02370e21ab56.jpg)
+
+As with the recordings tab, click on any drum track to play it, and turn on looping to play it on a loop.
+
+### How do I modify app Settings?
+From the overflow menu, click on Settings.
+
+### How do I change the theme?
+Go to Settings :arrow_right: Theme :arrow_right: Background
+
+### How do I set a custom wallpaper?
+Go to Settings :arrow_right: Theme :arrow_right: Background
+
+### How do I change input and output audio devices?
+Go to Settings :arrow_right: Audio Devices :arrow_right: Input / Output Device
+
+### I plugged in a guitar and headphones, but the audio is playing from my phone mic to the phone speaker.
+### I plugged in a USB Audio device / interface, but audio is playing from the phone speaker.
+When you insert or remove an audio device, close the app completely, and open it again to make the audio system pick up the new device automatically for playing / recording audio. 
+
+:bulb: You can always set an input / output device manually by going to Settings :arrow_right: Theme :arrow_right: Background
