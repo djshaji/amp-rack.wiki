@@ -7,6 +7,8 @@ Amp Rack is a Guitar / Voice Audio Effects Processor for Android. Amp Rack is an
 
 ### Features
 
+* Quick Patch: One tap to change factory patches for finding sounds quickly
+
 * High Quality Audio Plugins such as different Distortion, Overdrive, Cabinet Emulation, Delay, Echo, Reverb, Compressors, Limiters, Sustain, Vocoders, Tube Emulators, and even Autotune (and many more!
 
 * Easy to use UI with customizable background!
