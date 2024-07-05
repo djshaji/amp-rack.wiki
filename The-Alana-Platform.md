@@ -21,3 +21,6 @@ This is a Crazy Idea™ and I have no clue if it can actually be done and if it 
 * Connect this via a cable to phone to (get this) load user presets and new plugins from the (existing) Amp Rack app (phone and PC). Plugins and presets will have a :floppy_disk: send to pedal button to, well, send it to the pedal. It will also have a manage pedal screen where the user can add / remove plugins and presets. Also copy over presets from pedal to phone / PC (A1, A2)
 * (And, get this) connect this to a PC to use it (and this is nuts!) as a USB audio interface
 * it will have a nice tiny LCD Display, knobs and buttons to edit presets, and of course pedals :arrow_right: up / down patches
+
+Unrealistic sample:
+![pedal1](https://github.com/djshaji/amp-rack/assets/17184025/754c2340-3a18-4f92-bed6-a4f73fafbfa7)
