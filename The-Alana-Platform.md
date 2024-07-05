@@ -18,5 +18,6 @@ This is a Crazy Idea™ and I have no clue if it can actually be done and if it 
 ### Development Plan
 * (At first) NCurses (!) interface for Amp Rack
 * Write own (get this) statically linked init in C, which will mount a readonly partition, load the amp rack application off of it, and then mount a tiny read write partition to save user presets (and new plugins)
-* Connect this via a cable to phone to (get this) load user presets and new plugins from the (existing) Amp Rack app. Plugins and presets will have a :floppy_disk: send to pedal button to, well, send it to the pedal. It will also have a manage pedal screen where the user can add / remove plugins and presets.
+* Connect this via a cable to phone to (get this) load user presets and new plugins from the (existing) Amp Rack app (phone and PC). Plugins and presets will have a :floppy_disk: send to pedal button to, well, send it to the pedal. It will also have a manage pedal screen where the user can add / remove plugins and presets. Also copy over presets from pedal to phone / PC (A1, A2)
 * (And, get this) connect this to a PC to use it (and this is nuts!) as a USB audio interface
+* it will have a nice tiny LCD Display, knobs and buttons to edit presets, and of course pedals :arrow_right: up / down patches
